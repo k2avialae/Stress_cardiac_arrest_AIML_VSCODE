@@ -1,0 +1,6 @@
+Model,Train_Acc,Val_Acc,Overfit_Gap,Val_Macro_F1
+Logistic Regression,0.938,0.797,0.14,0.77
+Random Forest,0.996,0.751,0.245,0.67
+Decision Tree,0.832,0.659,0.173,0.623
+"ANN (PyTorch, 35 ep)",0.922,0.624,0.297,0.615
+K-NN (k=5),0.84,0.735,0.105,0.603
