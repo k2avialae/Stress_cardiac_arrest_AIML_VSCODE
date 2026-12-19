@@ -1,0 +1,6 @@
+Model,Train Acc,5-Fold Val Acc,Overfit Gap (Acc),5-Fold Macro-F1,Train ROC-AUC,5-Fold Val ROC-AUC
+PyTorch ANN,0.971,0.686,0.286,0.631,0.994,0.757
+Logistic Regression,0.864,0.714,0.15,0.674,0.948,0.69
+Random Forest,1.0,0.657,0.343,0.608,1.0,0.673
+Decision Tree,0.964,0.714,0.25,0.684,0.983,0.65
+K-NN (k=5),0.707,0.657,0.05,0.489,0.823,0.6
