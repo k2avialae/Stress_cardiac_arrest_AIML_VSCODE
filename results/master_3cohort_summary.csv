@@ -1,0 +1,4 @@
+Cohort,Samples (n),LogReg Val Acc,RF Val Acc,ANN Val Acc,LogReg Gap,RF Gap,ANN Gap,LogReg Val AUC,ANN Val AUC
+"GSE116250 (Human LV, n=64, 3-Class)",64,0.797,0.751,0.624,0.14,0.245,0.297,,
+"GSE29540 (Human Blood, n=35, Binary)",35,0.714,0.657,0.686,0.15,0.343,0.286,0.69,0.757
+"GSE263648 (Mouse snRNA, n=12,000, Binary)",12000,0.537,0.606,0.591,0.048,0.087,0.061,0.536,0.647

@@ -6,3 +6,4 @@ data/raw/
 *.soft.gz
 *.h5ad
 *.tar
+data/
